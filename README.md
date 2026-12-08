@@ -2,7 +2,7 @@
 
 **Backend & Open-Source Developer · Building with Go & Python · Preparing for LFX Mentorship**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ritikk312-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/Ritikk312)
+[![GitHub](https://img.shields.io/badge/GitHub-rr3122-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/rr3122)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ritik_Saini-0d1117?style=flat-square&logo=linkedin&logoColor=00ADD8)](https://www.linkedin.com/in/ritik-saini-059424433)
 [![Email](https://img.shields.io/badge/Email-rytiksaini%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=00ADD8)](mailto:rytiksaini@gmail.com)
 [![Target](https://img.shields.io/badge/Target-LFX_Mentorship-00ADD8?style=flat-square&logo=linuxfoundation&logoColor=white)](https://mentorship.lfx.linuxfoundation.org/)
@@ -28,7 +28,7 @@ type Engineer struct {
 func main() {
 	ritik := Engineer{
 		Name:     "Ritik Saini",
-		Handle:   "Ritikk312",
+		Handle:   "rr3122",
 		Location: "Bengaluru, India",
 		Stack:    []string{"Go", "Python", "JavaScript", "REST APIs", "Git"},
 		Focus:    []string{"Open Source", "Backend Systems", "Cloud-Native & Security Tooling"},
@@ -49,7 +49,7 @@ Actively contributing to upstream open-source repositories in the Go, security/c
 | :--- | :--- | :--- | :--- |
 | **[privateerproj/pvtr](https://github.com/privateerproj/pvtr)** | `Go` · OpenSSF Security & Compliance | [PR #439](https://github.com/privateerproj/pvtr/pull/439) — Corrected YAML sample config fixture & plugin coordinates (`90.7%` test coverage) | `Open PR` |
 | **[sktime/sktime](https://github.com/sktime/sktime)** | `Python` · Time-Series ML | [PR #12052](https://github.com/sktime/sktime/pull/12052) — Respect estimator test skip tags in `check_estimator` | `Open PR` |
-| **[Apicurio/apicurio-registry](https://github.com/Ritikk312/apicurio-registry)** | API & Schema Registry | Forked and exploring schema registry internals & API workflows | `Exploring` |
+| **[Apicurio/apicurio-registry](https://github.com/rr3122/apicurio-registry)** | API & Schema Registry | Forked and exploring schema registry internals & API workflows | `Exploring` |
 
 ---
 
@@ -57,8 +57,8 @@ Actively contributing to upstream open-source repositories in the Go, security/c
 
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
-| **[CHUNKED-UPLOAD-SERVICE](https://github.com/Ritikk312/CHUNKED-UPLOAD-SERVICE)** | `Python` `Flask` `JavaScript` `Vercel Blob` | Resumable, fault-tolerant file upload platform splitting files into 2 MB chunks with exponential-backoff retries, session recovery, and SHA-256 integrity verification (`8` PRs shipped). |
-| **[Django-Rest-API](https://github.com/Ritikk312/Django-Rest-API)** | `Python` `Django` `REST` | Backend REST API service for structured JSON serialization and API endpoint workflows. |
+| **[CHUNKED-UPLOAD-SERVICE](https://github.com/rr3122/CHUNKED-UPLOAD-SERVICE)** | `Python` `Flask` `JavaScript` `Vercel Blob` | Resumable, fault-tolerant file upload platform splitting files into 2 MB chunks with exponential-backoff retries, session recovery, and SHA-256 integrity verification (`8` PRs shipped). |
+| **[Django-Rest-API](https://github.com/rr3122/Django-Rest-API)** | `Python` `Django` `REST` | Backend REST API service for structured JSON serialization and API endpoint workflows. |
 | **Password Strength Checker** *(OJT)* | `Python` | Security-oriented CLI validator checking length, character classes, and input constraints. |
 
 ---
@@ -81,18 +81,18 @@ Actively contributing to upstream open-source repositories in the Go, security/c
 ### GitHub Stats & Contributions
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ritikk312&theme=github_dark" alt="Ritikk312 Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rr3122&theme=github_dark" alt="rr3122 Profile Details" />
 </p>
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ritikk312&theme=github_dark" alt="Ritikk312 GitHub Stats" height="175" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ritikk312&theme=github_dark" alt="Ritikk312 Languages" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rr3122&theme=github_dark" alt="rr3122 GitHub Stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rr3122&theme=github_dark" alt="rr3122 Languages" height="175" />
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=Ritikk312&background=0d1117&border=2e343b&stroke=2e343b&ring=00ADD8&fire=00ADD8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00ADD8&sideLabels=8b949e&dates=8b949e" alt="Ritikk312 Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=rr3122&background=0d1117&border=2e343b&stroke=2e343b&ring=00ADD8&fire=00ADD8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00ADD8&sideLabels=8b949e&dates=8b949e" alt="rr3122 Contribution Streak" />
 </p>
 
 <p align="left">
-  <img src="https://ghchart.rshah.org/00ADD8/Ritikk312" alt="Ritikk312 Contribution Graph" />
+  <img src="https://ghchart.rshah.org/00ADD8/rr3122" alt="rr3122 Contribution Graph" />
 </p>
