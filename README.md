@@ -19,7 +19,6 @@ import "fmt"
 type Engineer struct {
 	Name      string
 	Handle    string
-	Education string
 	Location  string
 	Stack     []string
 	Focus     []string
@@ -28,13 +27,12 @@ type Engineer struct {
 
 func main() {
 	ritik := Engineer{
-		Name:      "Ritik Saini",
-		Handle:    "Ritikk312",
-		Education: "B.Tech CSE (Applied AI) · Polaris School of Technology (2026–2030)",
-		Location:  "Bengaluru, India",
-		Stack:     []string{"Go", "Python", "JavaScript", "REST APIs", "Git"},
-		Focus:     []string{"Open Source", "Backend Systems", "Cloud-Native & Security Tooling"},
-		Goal:      "LFX Mentorship",
+		Name:     "Ritik Saini",
+		Handle:   "Ritikk312",
+		Location: "Bengaluru, India",
+		Stack:    []string{"Go", "Python", "JavaScript", "REST APIs", "Git"},
+		Focus:    []string{"Open Source", "Backend Systems", "Cloud-Native & Security Tooling"},
+		Goal:     "LFX Mentorship",
 	}
 
 	fmt.Printf("%s (@%s) -> %s\n", ritik.Name, ritik.Handle, ritik.Goal)
